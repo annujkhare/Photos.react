@@ -1,0 +1,68 @@
+
+/* Background */
+body {
+  background-color: #000;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container */
+.photo-container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Title */
+.photo-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Grid layout (reduced gap) */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; /* Reduced from 25px to 10px */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Photo card */
+.photo-card {
+  background-color: #111;
+  border: 2px solid white;
+  width: 200px;
+  padding: 8px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Image box */
+.photo-card img {
+  width: 180px;
+  height: 180px;
+  display: block;
+  margin: 0 auto 8px;
+  object-fit: cover;
+}
+
+/* Caption text */
+.photo-card p {
+  color: white;
+  font-size: 0.85rem;
+  text-transform: lowercase;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Loading and error */
+.loading,
+.error {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 50px;
+}
+
+.error {
+  color: red;
+}
