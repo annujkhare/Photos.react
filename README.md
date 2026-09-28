@@ -1,6 +1,7 @@
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Netlify :- https://lucky-druid-aaeb6a.netlify.app/
 
 ## Available Scripts
 
